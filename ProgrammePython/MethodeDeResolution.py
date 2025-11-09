@@ -146,3 +146,5 @@ def balayage_newton(fonction, derivee_fonction, borne_inferieure, borne_superieu
         if solution is not None:
             return solution
     return None
+# Fin du fichier MethodeDeResolution.py
+
